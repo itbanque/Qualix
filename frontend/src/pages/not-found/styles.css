@@ -1,0 +1,26 @@
+.not-found-page {
+  min-height: 100vh;
+  display: grid;
+  place-content: center;
+  gap: 14px;
+  padding: 24px;
+  text-align: center;
+  background: linear-gradient(135deg, #f4efe6 0%, #efe5d6 100%);
+}
+
+.not-found-page span {
+  color: #8c5b17;
+  font-size: 0.82rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.not-found-page h1,
+.not-found-page p {
+  margin: 0;
+}
+
+.not-found-page a {
+  color: #2a735f;
+  font-weight: 600;
+}
